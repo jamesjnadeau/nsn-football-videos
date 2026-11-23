@@ -1,8 +1,28 @@
 {
- "generated": "2026-11-16T20:07:41.491834Z",
+ "generated": "2026-11-23T21:57:05.580560Z",
  "source": "https://www.nsnsports.net/high-schools/vermont/",
- "count": 331,
+ "count": 335,
  "games": [
+  {
+   "id": "4857479",
+   "title": "North/South All-Star Football Classic",
+   "date": "2026-11-22T17:30:00Z",
+   "season": 2026,
+   "sport": "Football",
+   "status": "Archived",
+   "home": null,
+   "away": null,
+   "teams": [],
+   "teamSlugs": [],
+   "round": "",
+   "durationSec": 11720,
+   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/4857479?autoplay=0",
+   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/32/28/89/0/3228890.png",
+   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4857479",
+   "pageUrl": "https://www.nsnsports.net/sponsors/north-south/?bfplayvid=4857479",
+   "requiresLogin": false,
+   "source": "NSN Temp 4"
+  },
   {
    "id": "4720098",
    "title": "#6 Spaulding vs #3 Lyndon - VPA Division II Football Wild Card Round",
@@ -30,28 +50,28 @@
    "source": "LittletonChevy"
   },
   {
-   "id": "4719996",
-   "title": "#5 Seawolves vs #4 Essex - VPA Division I Football Wild Card Round",
+   "id": "4719995",
+   "title": "#6 Middlebury vs #3 Mt. Anthony - VPA Division I Football Wild Card Round",
    "date": "2026-10-30T23:00:00Z",
    "season": 2026,
    "sport": "Football",
    "status": "Archived",
-   "home": "Essex",
-   "away": "Seawolves",
+   "home": "Mt. Anthony",
+   "away": "Middlebury",
    "teams": [
-    "Seawolves",
-    "Essex"
+    "Middlebury",
+    "Mt. Anthony"
    ],
    "teamSlugs": [
-    "seawolves",
-    "essex"
+    "middlebury",
+    "mt-anthony"
    ],
    "round": "VPA Division I Football Wild Card Round",
-   "durationSec": 9370,
-   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/4719996?autoplay=0",
+   "durationSec": 9590,
+   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/4719995?autoplay=0",
    "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/32/28/89/0/3228890.png",
-   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4719996",
-   "pageUrl": "https://www.nsnsports.net/sponsors/vfn/?bfplayvid=4719996",
+   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4719995",
+   "pageUrl": "https://www.nsnsports.net/sponsors/vfn/?bfplayvid=4719995",
    "requiresLogin": false,
    "source": "VFN"
   },
@@ -82,28 +102,28 @@
    "source": "VFN"
   },
   {
-   "id": "4719995",
-   "title": "#6 Middlebury vs #3 Mt. Anthony - VPA Division I Football Wild Card Round",
+   "id": "4719996",
+   "title": "#5 Seawolves vs #4 Essex - VPA Division I Football Wild Card Round",
    "date": "2026-10-30T23:00:00Z",
    "season": 2026,
    "sport": "Football",
    "status": "Archived",
-   "home": "Mt. Anthony",
-   "away": "Middlebury",
+   "home": "Essex",
+   "away": "Seawolves",
    "teams": [
-    "Middlebury",
-    "Mt. Anthony"
+    "Seawolves",
+    "Essex"
    ],
    "teamSlugs": [
-    "middlebury",
-    "mt-anthony"
+    "seawolves",
+    "essex"
    ],
    "round": "VPA Division I Football Wild Card Round",
-   "durationSec": 9590,
-   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/4719995?autoplay=0",
+   "durationSec": 9370,
+   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/4719996?autoplay=0",
    "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/32/28/89/0/3228890.png",
-   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4719995",
-   "pageUrl": "https://www.nsnsports.net/sponsors/vfn/?bfplayvid=4719995",
+   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4719996",
+   "pageUrl": "https://www.nsnsports.net/sponsors/vfn/?bfplayvid=4719996",
    "requiresLogin": false,
    "source": "VFN"
   },
@@ -130,32 +150,6 @@
    "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/32/28/89/0/3228890.png",
    "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4719997",
    "pageUrl": "https://www.nsnsports.net/sponsors/vfn/?bfplayvid=4719997",
-   "requiresLogin": false,
-   "source": "VFN"
-  },
-  {
-   "id": "4719999",
-   "title": "#7 Mill River vs #2 Mt. Abraham - VPA Division III Football Wild Card Round",
-   "date": "2026-10-30T23:00:00Z",
-   "season": 2026,
-   "sport": "Football",
-   "status": "Archived",
-   "home": "Mt. Abraham/Vergennes",
-   "away": "Mill River",
-   "teams": [
-    "Mill River",
-    "Mt. Abraham/Vergennes"
-   ],
-   "teamSlugs": [
-    "mill-river",
-    "mt-abraham-vergennes"
-   ],
-   "round": "VPA Division III Football Wild Card Round",
-   "durationSec": 11690,
-   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/4719999?autoplay=0",
-   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/32/28/89/0/3228890.png",
-   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4719999",
-   "pageUrl": "https://www.nsnsports.net/sponsors/vfn/?bfplayvid=4719999",
    "requiresLogin": false,
    "source": "VFN"
   },
@@ -212,6 +206,32 @@
    "source": "VFN"
   },
   {
+   "id": "4719999",
+   "title": "#7 Mill River vs #2 Mt. Abraham - VPA Division III Football Wild Card Round",
+   "date": "2026-10-30T23:00:00Z",
+   "season": 2026,
+   "sport": "Football",
+   "status": "Archived",
+   "home": "Mt. Abraham/Vergennes",
+   "away": "Mill River",
+   "teams": [
+    "Mill River",
+    "Mt. Abraham/Vergennes"
+   ],
+   "teamSlugs": [
+    "mill-river",
+    "mt-abraham-vergennes"
+   ],
+   "round": "VPA Division III Football Wild Card Round",
+   "durationSec": 11690,
+   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/4719999?autoplay=0",
+   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/32/28/89/0/3228890.png",
+   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4719999",
+   "pageUrl": "https://www.nsnsports.net/sponsors/vfn/?bfplayvid=4719999",
+   "requiresLogin": false,
+   "source": "VFN"
+  },
+  {
    "id": "4720574",
    "title": "#5 Windsor vs #4 Springfield - VPA Division III Football Wild Card Round",
    "date": "2026-10-30T23:00:00Z",
@@ -234,32 +254,6 @@
    "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/57/20/02/5/5720025.png",
    "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4720574",
    "pageUrl": "https://www.nsnsports.net/sponsors/vfn/?bfplayvid=4720574",
-   "requiresLogin": false,
-   "source": "VFN"
-  },
-  {
-   "id": "4710872",
-   "title": "#7 U-32 vs #2 Fair Haven - VPA Division II Football Wild Card Round",
-   "date": "2026-10-29T23:00:00Z",
-   "season": 2026,
-   "sport": "Football",
-   "status": "Archived",
-   "home": "Fair Haven",
-   "away": "U-32",
-   "teams": [
-    "U-32",
-    "Fair Haven"
-   ],
-   "teamSlugs": [
-    "u-32",
-    "fair-haven"
-   ],
-   "round": "VPA Division II Football Wild Card Round",
-   "durationSec": 6970,
-   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/4710872?autoplay=0",
-   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/57/16/87/3/5716873.png",
-   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4710872",
-   "pageUrl": "https://www.nsnsports.net/sponsors/vfn/?bfplayvid=4710872",
    "requiresLogin": false,
    "source": "VFN"
   },
@@ -316,30 +310,30 @@
    "source": "LittletonChevy"
   },
   {
-   "id": "4546433",
-   "title": "Bellows Falls vs. Springfield",
-   "date": "2026-10-24T23:00:00Z",
+   "id": "4710872",
+   "title": "#7 U-32 vs #2 Fair Haven - VPA Division II Football Wild Card Round",
+   "date": "2026-10-29T23:00:00Z",
    "season": 2026,
    "sport": "Football",
    "status": "Archived",
-   "home": "Springfield",
-   "away": "Bellows Falls",
+   "home": "Fair Haven",
+   "away": "U-32",
    "teams": [
-    "Bellows Falls",
-    "Springfield"
+    "U-32",
+    "Fair Haven"
    ],
    "teamSlugs": [
-    "bellows-falls",
-    "springfield"
+    "u-32",
+    "fair-haven"
    ],
-   "round": "",
-   "durationSec": 10140,
-   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/4546433?autoplay=0",
-   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/32/28/89/0/3228890.png",
-   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4546433",
-   "pageUrl": "https://www.nsnsports.net/sponsors/lovell-farms/?bfplayvid=4546433",
+   "round": "VPA Division II Football Wild Card Round",
+   "durationSec": 6970,
+   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/4710872?autoplay=0",
+   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/57/16/87/3/5716873.png",
+   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4710872",
+   "pageUrl": "https://www.nsnsports.net/sponsors/vfn/?bfplayvid=4710872",
    "requiresLogin": false,
-   "source": "Lovell Farms"
+   "source": "VFN"
   },
   {
    "id": "4546360",
@@ -368,30 +362,30 @@
    "source": "VT Plumbing Heating"
   },
   {
-   "id": "4680720",
-   "title": "Windsor vs. Woodstock",
-   "date": "2026-10-24T18:00:00Z",
+   "id": "4546433",
+   "title": "Bellows Falls vs. Springfield",
+   "date": "2026-10-24T23:00:00Z",
    "season": 2026,
    "sport": "Football",
    "status": "Archived",
-   "home": "Woodstock",
-   "away": "Windsor",
+   "home": "Springfield",
+   "away": "Bellows Falls",
    "teams": [
-    "Windsor",
-    "Woodstock"
+    "Bellows Falls",
+    "Springfield"
    ],
    "teamSlugs": [
-    "windsor",
-    "woodstock"
+    "bellows-falls",
+    "springfield"
    ],
    "round": "",
-   "durationSec": 9030,
-   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/4680720?autoplay=0",
+   "durationSec": 10140,
+   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/4546433?autoplay=0",
    "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/32/28/89/0/3228890.png",
-   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4680720",
-   "pageUrl": "https://www.nsnsports.net/sponsors/vfn/?bfplayvid=4680720",
+   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4546433",
+   "pageUrl": "https://www.nsnsports.net/sponsors/lovell-farms/?bfplayvid=4546433",
    "requiresLogin": false,
-   "source": "VFN"
+   "source": "Lovell Farms"
   },
   {
    "id": "4681440",
@@ -416,6 +410,32 @@
    "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/57/01/47/7/5701477.png",
    "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4681440",
    "pageUrl": "https://www.nsnsports.net/sponsors/vfn/?bfplayvid=4681440",
+   "requiresLogin": false,
+   "source": "VFN"
+  },
+  {
+   "id": "4680720",
+   "title": "Windsor vs. Woodstock",
+   "date": "2026-10-24T18:00:00Z",
+   "season": 2026,
+   "sport": "Football",
+   "status": "Archived",
+   "home": "Woodstock",
+   "away": "Windsor",
+   "teams": [
+    "Windsor",
+    "Woodstock"
+   ],
+   "teamSlugs": [
+    "windsor",
+    "woodstock"
+   ],
+   "round": "",
+   "durationSec": 9030,
+   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/4680720?autoplay=0",
+   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/32/28/89/0/3228890.png",
+   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4680720",
+   "pageUrl": "https://www.nsnsports.net/sponsors/vfn/?bfplayvid=4680720",
    "requiresLogin": false,
    "source": "VFN"
   },
@@ -472,56 +492,82 @@
    "source": "LittletonChevy"
   },
   {
-   "id": "4546081",
-   "title": "Fair Faven vs. Hartford",
+   "id": "4546476",
+   "title": "Essex vs. Burr & Burton",
    "date": "2026-10-23T23:00:00Z",
    "season": 2026,
    "sport": "Football",
    "status": "Archived",
-   "home": "Hartford",
-   "away": "Fair Faven",
+   "home": "Burr & Burton",
+   "away": "Essex",
    "teams": [
-    "Fair Faven",
-    "Hartford"
+    "Essex",
+    "Burr & Burton"
    ],
    "teamSlugs": [
-    "fair-faven",
-    "hartford"
+    "essex",
+    "burr-burton"
    ],
    "round": "",
-   "durationSec": 10050,
-   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/4546081?autoplay=0",
-   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/32/28/89/0/3228890.png",
-   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4546081",
-   "pageUrl": "https://www.nsnsports.net/sponsors/hartford-auto/?bfplayvid=4546081",
+   "durationSec": 7330,
+   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/4546476?autoplay=0",
+   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/56/98/20/7/5698207.png",
+   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4546476",
+   "pageUrl": "https://www.nsnsports.net/sponsors/vfn/?bfplayvid=4546476",
    "requiresLogin": false,
-   "source": "Hartford Auto"
+   "source": "VFN"
   },
   {
-   "id": "4546323",
-   "title": "Middlebury vs. Rutland",
+   "id": "4680719",
+   "title": "Rice vs. Milton",
    "date": "2026-10-23T23:00:00Z",
    "season": 2026,
    "sport": "Football",
    "status": "Archived",
-   "home": "Rutland",
-   "away": "Middlebury",
+   "home": "Milton",
+   "away": "Rice Memorial",
    "teams": [
-    "Middlebury",
-    "Rutland"
+    "Rice Memorial",
+    "Milton"
    ],
    "teamSlugs": [
-    "middlebury",
-    "rutland"
+    "rice-memorial",
+    "milton"
    ],
    "round": "",
-   "durationSec": 10970,
-   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/4546323?autoplay=0",
-   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/32/28/89/0/3228890.png",
-   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4546323",
-   "pageUrl": "https://www.nsnsports.net/sponsors/dennis-newton/?bfplayvid=4546323",
+   "durationSec": 9950,
+   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/4680719?autoplay=0",
+   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/56/98/59/5/5698595.png",
+   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4680719",
+   "pageUrl": "https://www.nsnsports.net/sponsors/vfn/?bfplayvid=4680719",
    "requiresLogin": false,
-   "source": "Dennis Newton Electrical"
+   "source": "VFN"
+  },
+  {
+   "id": "4680718",
+   "title": "Mt. Anthony vs. Brattleboro",
+   "date": "2026-10-23T23:00:00Z",
+   "season": 2026,
+   "sport": "Football",
+   "status": "Archived",
+   "home": "Brattleboro",
+   "away": "Mt. Anthony",
+   "teams": [
+    "Mt. Anthony",
+    "Brattleboro"
+   ],
+   "teamSlugs": [
+    "mt-anthony",
+    "brattleboro"
+   ],
+   "round": "",
+   "durationSec": 8170,
+   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/4680718?autoplay=0",
+   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/32/28/89/0/3228890.png",
+   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4680718",
+   "pageUrl": "https://www.nsnsports.net/sponsors/vfn/?bfplayvid=4680718",
+   "requiresLogin": false,
+   "source": "VFN"
   },
   {
    "id": "4537251",
@@ -576,6 +622,32 @@
    "source": "VFN"
   },
   {
+   "id": "4546323",
+   "title": "Middlebury vs. Rutland",
+   "date": "2026-10-23T23:00:00Z",
+   "season": 2026,
+   "sport": "Football",
+   "status": "Archived",
+   "home": "Rutland",
+   "away": "Middlebury",
+   "teams": [
+    "Middlebury",
+    "Rutland"
+   ],
+   "teamSlugs": [
+    "middlebury",
+    "rutland"
+   ],
+   "round": "",
+   "durationSec": 10970,
+   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/4546323?autoplay=0",
+   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/32/28/89/0/3228890.png",
+   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4546323",
+   "pageUrl": "https://www.nsnsports.net/sponsors/dennis-newton/?bfplayvid=4546323",
+   "requiresLogin": false,
+   "source": "Dennis Newton Electrical"
+  },
+  {
    "id": "4545853",
    "title": "Mt. Mansfield vs. North Country",
    "date": "2026-10-23T23:00:00Z",
@@ -602,30 +674,30 @@
    "source": "LittletonChevy"
   },
   {
-   "id": "4546476",
-   "title": "Essex vs. Burr & Burton",
+   "id": "4546081",
+   "title": "Fair Faven vs. Hartford",
    "date": "2026-10-23T23:00:00Z",
    "season": 2026,
    "sport": "Football",
    "status": "Archived",
-   "home": "Burr & Burton",
-   "away": "Essex",
+   "home": "Hartford",
+   "away": "Fair Faven",
    "teams": [
-    "Essex",
-    "Burr & Burton"
+    "Fair Faven",
+    "Hartford"
    ],
    "teamSlugs": [
-    "essex",
-    "burr-burton"
+    "fair-faven",
+    "hartford"
    ],
    "round": "",
-   "durationSec": 7330,
-   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/4546476?autoplay=0",
-   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/56/98/20/7/5698207.png",
-   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4546476",
-   "pageUrl": "https://www.nsnsports.net/sponsors/vfn/?bfplayvid=4546476",
+   "durationSec": 10050,
+   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/4546081?autoplay=0",
+   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/32/28/89/0/3228890.png",
+   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4546081",
+   "pageUrl": "https://www.nsnsports.net/sponsors/hartford-auto/?bfplayvid=4546081",
    "requiresLogin": false,
-   "source": "VFN"
+   "source": "Hartford Auto"
   },
   {
    "id": "4545921",
@@ -652,58 +724,6 @@
    "pageUrl": "https://www.nsnsports.net/sponsors/nwmc/?bfplayvid=4545921",
    "requiresLogin": false,
    "source": "Northwestern Medical Center"
-  },
-  {
-   "id": "4680718",
-   "title": "Mt. Anthony vs. Brattleboro",
-   "date": "2026-10-23T23:00:00Z",
-   "season": 2026,
-   "sport": "Football",
-   "status": "Archived",
-   "home": "Brattleboro",
-   "away": "Mt. Anthony",
-   "teams": [
-    "Mt. Anthony",
-    "Brattleboro"
-   ],
-   "teamSlugs": [
-    "mt-anthony",
-    "brattleboro"
-   ],
-   "round": "",
-   "durationSec": 8170,
-   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/4680718?autoplay=0",
-   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/32/28/89/0/3228890.png",
-   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4680718",
-   "pageUrl": "https://www.nsnsports.net/sponsors/vfn/?bfplayvid=4680718",
-   "requiresLogin": false,
-   "source": "VFN"
-  },
-  {
-   "id": "4680719",
-   "title": "Rice vs. Milton",
-   "date": "2026-10-23T23:00:00Z",
-   "season": 2026,
-   "sport": "Football",
-   "status": "Archived",
-   "home": "Milton",
-   "away": "Rice Memorial",
-   "teams": [
-    "Rice Memorial",
-    "Milton"
-   ],
-   "teamSlugs": [
-    "rice-memorial",
-    "milton"
-   ],
-   "round": "",
-   "durationSec": 9950,
-   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/4680719?autoplay=0",
-   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/56/98/59/5/5698595.png",
-   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4680719",
-   "pageUrl": "https://www.nsnsports.net/sponsors/vfn/?bfplayvid=4680719",
-   "requiresLogin": false,
-   "source": "VFN"
   },
   {
    "id": "4537249",
@@ -758,28 +778,54 @@
    "source": "NSN High Vermont"
   },
   {
-   "id": "4546475",
-   "title": "Rutland vs. Burr & Burton",
+   "id": "4537247",
+   "title": "Seawolves vs. Essex",
    "date": "2026-10-16T23:00:00Z",
    "season": 2026,
    "sport": "Football",
    "status": "Archived",
-   "home": "Burr & Burton",
-   "away": "Rutland",
+   "home": "Essex",
+   "away": "Seawolves",
    "teams": [
-    "Rutland",
-    "Burr & Burton"
+    "Seawolves",
+    "Essex"
    ],
    "teamSlugs": [
-    "rutland",
-    "burr-burton"
+    "seawolves",
+    "essex"
    ],
    "round": "",
-   "durationSec": 8440,
-   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/4546475?autoplay=0",
+   "durationSec": 9570,
+   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/4537247?autoplay=0",
+   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/56/82/56/0/5682560.png",
+   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4537247",
+   "pageUrl": "https://www.nsnsports.net/sponsors/vfn/?bfplayvid=4537247",
+   "requiresLogin": false,
+   "source": "VFN"
+  },
+  {
+   "id": "4537248",
+   "title": "Springfield vs. Otter Valley",
+   "date": "2026-10-16T23:00:00Z",
+   "season": 2026,
+   "sport": "Football",
+   "status": "Archived",
+   "home": "Otter Valley",
+   "away": "Springfield",
+   "teams": [
+    "Springfield",
+    "Otter Valley"
+   ],
+   "teamSlugs": [
+    "springfield",
+    "otter-valley"
+   ],
+   "round": "",
+   "durationSec": 8200,
+   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/4537248?autoplay=0",
    "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/32/28/89/0/3228890.png",
-   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4546475",
-   "pageUrl": "https://www.nsnsports.net/sponsors/vfn/?bfplayvid=4546475",
+   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4537248",
+   "pageUrl": "https://www.nsnsports.net/sponsors/vfn/?bfplayvid=4537248",
    "requiresLogin": false,
    "source": "VFN"
   },
@@ -810,30 +856,30 @@
    "source": "LittletonChevy"
   },
   {
-   "id": "4546432",
-   "title": "Mt. Mansfield vs. Bellows Falls",
+   "id": "4546322",
+   "title": "Brattleboro vs. Middlebury",
    "date": "2026-10-16T23:00:00Z",
    "season": 2026,
    "sport": "Football",
    "status": "Archived",
-   "home": "Bellows Falls",
-   "away": "Mt. Mansfield",
+   "home": "Middlebury",
+   "away": "Brattleboro",
    "teams": [
-    "Mt. Mansfield",
-    "Bellows Falls"
+    "Brattleboro",
+    "Middlebury"
    ],
    "teamSlugs": [
-    "mt-mansfield",
-    "bellows-falls"
+    "brattleboro",
+    "middlebury"
    ],
    "round": "",
-   "durationSec": 6070,
-   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/4546432?autoplay=0",
+   "durationSec": 7720,
+   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/4546322?autoplay=0",
    "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/32/28/89/0/3228890.png",
-   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4546432",
-   "pageUrl": "https://www.nsnsports.net/sponsors/lovell-farms/?bfplayvid=4546432",
+   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4546322",
+   "pageUrl": "https://www.nsnsports.net/sponsors/dennis-newton/?bfplayvid=4546322",
    "requiresLogin": false,
-   "source": "Lovell Farms"
+   "source": "Dennis Newton Electrical"
   },
   {
    "id": "4546356",
@@ -862,80 +908,54 @@
    "source": "VT Plumbing Heating"
   },
   {
-   "id": "4546322",
-   "title": "Brattleboro vs. Middlebury",
+   "id": "4546432",
+   "title": "Mt. Mansfield vs. Bellows Falls",
    "date": "2026-10-16T23:00:00Z",
    "season": 2026,
    "sport": "Football",
    "status": "Archived",
-   "home": "Middlebury",
-   "away": "Brattleboro",
+   "home": "Bellows Falls",
+   "away": "Mt. Mansfield",
    "teams": [
-    "Brattleboro",
-    "Middlebury"
+    "Mt. Mansfield",
+    "Bellows Falls"
    ],
    "teamSlugs": [
-    "brattleboro",
-    "middlebury"
+    "mt-mansfield",
+    "bellows-falls"
    ],
    "round": "",
-   "durationSec": 7720,
-   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/4546322?autoplay=0",
+   "durationSec": 6070,
+   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/4546432?autoplay=0",
    "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/32/28/89/0/3228890.png",
-   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4546322",
-   "pageUrl": "https://www.nsnsports.net/sponsors/dennis-newton/?bfplayvid=4546322",
+   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4546432",
+   "pageUrl": "https://www.nsnsports.net/sponsors/lovell-farms/?bfplayvid=4546432",
    "requiresLogin": false,
-   "source": "Dennis Newton Electrical"
+   "source": "Lovell Farms"
   },
   {
-   "id": "4537248",
-   "title": "Springfield vs. Otter Valley",
+   "id": "4546475",
+   "title": "Rutland vs. Burr & Burton",
    "date": "2026-10-16T23:00:00Z",
    "season": 2026,
    "sport": "Football",
    "status": "Archived",
-   "home": "Otter Valley",
-   "away": "Springfield",
+   "home": "Burr & Burton",
+   "away": "Rutland",
    "teams": [
-    "Springfield",
-    "Otter Valley"
+    "Rutland",
+    "Burr & Burton"
    ],
    "teamSlugs": [
-    "springfield",
-    "otter-valley"
+    "rutland",
+    "burr-burton"
    ],
    "round": "",
-   "durationSec": 8200,
-   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/4537248?autoplay=0",
+   "durationSec": 8440,
+   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/4546475?autoplay=0",
    "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/32/28/89/0/3228890.png",
-   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4537248",
-   "pageUrl": "https://www.nsnsports.net/sponsors/vfn/?bfplayvid=4537248",
-   "requiresLogin": false,
-   "source": "VFN"
-  },
-  {
-   "id": "4537247",
-   "title": "Seawolves vs. Essex",
-   "date": "2026-10-16T23:00:00Z",
-   "season": 2026,
-   "sport": "Football",
-   "status": "Archived",
-   "home": "Essex",
-   "away": "Seawolves",
-   "teams": [
-    "Seawolves",
-    "Essex"
-   ],
-   "teamSlugs": [
-    "seawolves",
-    "essex"
-   ],
-   "round": "",
-   "durationSec": 9570,
-   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/4537247?autoplay=0",
-   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/56/82/56/0/5682560.png",
-   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4537247",
-   "pageUrl": "https://www.nsnsports.net/sponsors/vfn/?bfplayvid=4537247",
+   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4546475",
+   "pageUrl": "https://www.nsnsports.net/sponsors/vfn/?bfplayvid=4546475",
    "requiresLogin": false,
    "source": "VFN"
   },
@@ -1122,160 +1142,56 @@
    "source": "Northwestern Medical Center"
   },
   {
-   "id": "4546080",
-   "title": "Hartford vs. Mt. Anthony",
-   "date": "2026-10-09T23:00:00Z",
+   "id": "4537243",
+   "title": "Burr & Burton vs. CVU",
+   "date": "2026-10-10T17:00:00Z",
    "season": 2026,
    "sport": "Football",
    "status": "Archived",
-   "home": "Mt. Anthony",
-   "away": "Hartford",
+   "home": "CVU",
+   "away": "Burr & Burton",
    "teams": [
-    "Hartford",
-    "Mt. Anthony"
+    "Burr & Burton",
+    "CVU"
    ],
    "teamSlugs": [
-    "hartford",
-    "mt-anthony"
+    "burr-burton",
+    "cvu"
    ],
    "round": "",
-   "durationSec": 10710,
-   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/4546080?autoplay=0",
+   "durationSec": 8890,
+   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/4537243?autoplay=0",
    "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/32/28/89/0/3228890.png",
-   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4546080",
-   "pageUrl": "https://www.nsnsports.net/sponsors/hartford-auto/?bfplayvid=4546080",
-   "requiresLogin": false,
-   "source": "Hartford Auto"
-  },
-  {
-   "id": "4537239",
-   "title": "Otter Valley vs. Woodstock",
-   "date": "2026-10-09T23:00:00Z",
-   "season": 2026,
-   "sport": "Football",
-   "status": "Archived",
-   "home": "Woodstock",
-   "away": "Otter Valley",
-   "teams": [
-    "Otter Valley",
-    "Woodstock"
-   ],
-   "teamSlugs": [
-    "otter-valley",
-    "woodstock"
-   ],
-   "round": "",
-   "durationSec": 7200,
-   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/4537239?autoplay=0",
-   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/32/28/89/0/3228890.png",
-   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4537239",
-   "pageUrl": "https://www.nsnsports.net/sponsors/vfn/?bfplayvid=4537239",
+   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4537243",
+   "pageUrl": "https://www.nsnsports.net/sponsors/vfn/?bfplayvid=4537243",
    "requiresLogin": false,
    "source": "VFN"
   },
   {
-   "id": "4537241",
-   "title": "Windsor vs. Springfield",
+   "id": "4605013",
+   "title": "Fair Haven vs Colchester",
    "date": "2026-10-09T23:00:00Z",
    "season": 2026,
    "sport": "Football",
    "status": "Archived",
-   "home": "Springfield",
-   "away": "Windsor",
+   "home": "Colchester",
+   "away": "Fair Haven",
    "teams": [
-    "Windsor",
-    "Springfield"
+    "Fair Haven",
+    "Colchester"
    ],
    "teamSlugs": [
-    "windsor",
-    "springfield"
+    "fair-haven",
+    "colchester"
    ],
    "round": "",
-   "durationSec": 6690,
-   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/4537241?autoplay=0",
+   "durationSec": 8610,
+   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/4605013?autoplay=0",
    "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/32/28/89/0/3228890.png",
-   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4537241",
-   "pageUrl": "https://www.nsnsports.net/sponsors/vfn/?bfplayvid=4537241",
+   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4605013",
+   "pageUrl": "https://www.nsnsports.net/sponsors/vfn/?bfplayvid=4605013",
    "requiresLogin": false,
    "source": "VFN"
-  },
-  {
-   "id": "4545849",
-   "title": "Lyndon Institute vs. Bellows Falls",
-   "date": "2026-10-09T23:00:00Z",
-   "season": 2026,
-   "sport": "Football",
-   "status": "Archived",
-   "home": "Bellows Falls",
-   "away": "Lyndon Institute",
-   "teams": [
-    "Lyndon Institute",
-    "Bellows Falls"
-   ],
-   "teamSlugs": [
-    "lyndon-institute",
-    "bellows-falls"
-   ],
-   "round": "",
-   "durationSec": 9940,
-   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/4545849?autoplay=0",
-   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/43/62/50/0/4362500.png",
-   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4545849",
-   "pageUrl": "https://www.nsnsports.net/sponsors/crosstown-littleton/?bfplayvid=4545849",
-   "requiresLogin": false,
-   "source": "LittletonChevy"
-  },
-  {
-   "id": "4546236",
-   "title": "Rice vs. U-32",
-   "date": "2026-10-09T23:00:00Z",
-   "season": 2026,
-   "sport": "Football",
-   "status": "Archived",
-   "home": "U-32",
-   "away": "Rice Memorial",
-   "teams": [
-    "Rice Memorial",
-    "U-32"
-   ],
-   "teamSlugs": [
-    "rice-memorial",
-    "u-32"
-   ],
-   "round": "",
-   "durationSec": 8740,
-   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/4546236?autoplay=0",
-   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/56/66/49/0/5666490.png",
-   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4546236",
-   "pageUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4546236",
-   "requiresLogin": false,
-   "source": "NSN High Vermont"
-  },
-  {
-   "id": "4546321",
-   "title": "Essex vs. Middlebury",
-   "date": "2026-10-09T23:00:00Z",
-   "season": 2026,
-   "sport": "Football",
-   "status": "Archived",
-   "home": "Middlebury",
-   "away": "Essex",
-   "teams": [
-    "Essex",
-    "Middlebury"
-   ],
-   "teamSlugs": [
-    "essex",
-    "middlebury"
-   ],
-   "round": "",
-   "durationSec": 7910,
-   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/4546321?autoplay=0",
-   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/32/28/89/0/3228890.png",
-   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4546321",
-   "pageUrl": "https://www.nsnsports.net/sponsors/dennis-newton/?bfplayvid=4546321",
-   "requiresLogin": false,
-   "source": "Dennis Newton Electrical"
   },
   {
    "id": "4546358",
@@ -1304,28 +1220,158 @@
    "source": "VT Plumbing Heating"
   },
   {
-   "id": "4605013",
-   "title": "Fair Haven vs Colchester",
+   "id": "4546321",
+   "title": "Essex vs. Middlebury",
    "date": "2026-10-09T23:00:00Z",
    "season": 2026,
    "sport": "Football",
    "status": "Archived",
-   "home": "Colchester",
-   "away": "Fair Haven",
+   "home": "Middlebury",
+   "away": "Essex",
    "teams": [
-    "Fair Haven",
-    "Colchester"
+    "Essex",
+    "Middlebury"
    ],
    "teamSlugs": [
-    "fair-haven",
-    "colchester"
+    "essex",
+    "middlebury"
    ],
    "round": "",
-   "durationSec": 8610,
-   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/4605013?autoplay=0",
+   "durationSec": 7910,
+   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/4546321?autoplay=0",
    "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/32/28/89/0/3228890.png",
-   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4605013",
-   "pageUrl": "https://www.nsnsports.net/sponsors/vfn/?bfplayvid=4605013",
+   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4546321",
+   "pageUrl": "https://www.nsnsports.net/sponsors/dennis-newton/?bfplayvid=4546321",
+   "requiresLogin": false,
+   "source": "Dennis Newton Electrical"
+  },
+  {
+   "id": "4546236",
+   "title": "Rice vs. U-32",
+   "date": "2026-10-09T23:00:00Z",
+   "season": 2026,
+   "sport": "Football",
+   "status": "Archived",
+   "home": "U-32",
+   "away": "Rice Memorial",
+   "teams": [
+    "Rice Memorial",
+    "U-32"
+   ],
+   "teamSlugs": [
+    "rice-memorial",
+    "u-32"
+   ],
+   "round": "",
+   "durationSec": 8740,
+   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/4546236?autoplay=0",
+   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/56/66/49/0/5666490.png",
+   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4546236",
+   "pageUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4546236",
+   "requiresLogin": false,
+   "source": "NSN High Vermont"
+  },
+  {
+   "id": "4546080",
+   "title": "Hartford vs. Mt. Anthony",
+   "date": "2026-10-09T23:00:00Z",
+   "season": 2026,
+   "sport": "Football",
+   "status": "Archived",
+   "home": "Mt. Anthony",
+   "away": "Hartford",
+   "teams": [
+    "Hartford",
+    "Mt. Anthony"
+   ],
+   "teamSlugs": [
+    "hartford",
+    "mt-anthony"
+   ],
+   "round": "",
+   "durationSec": 10710,
+   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/4546080?autoplay=0",
+   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/32/28/89/0/3228890.png",
+   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4546080",
+   "pageUrl": "https://www.nsnsports.net/sponsors/hartford-auto/?bfplayvid=4546080",
+   "requiresLogin": false,
+   "source": "Hartford Auto"
+  },
+  {
+   "id": "4545849",
+   "title": "Lyndon Institute vs. Bellows Falls",
+   "date": "2026-10-09T23:00:00Z",
+   "season": 2026,
+   "sport": "Football",
+   "status": "Archived",
+   "home": "Bellows Falls",
+   "away": "Lyndon Institute",
+   "teams": [
+    "Lyndon Institute",
+    "Bellows Falls"
+   ],
+   "teamSlugs": [
+    "lyndon-institute",
+    "bellows-falls"
+   ],
+   "round": "",
+   "durationSec": 9940,
+   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/4545849?autoplay=0",
+   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/43/62/50/0/4362500.png",
+   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4545849",
+   "pageUrl": "https://www.nsnsports.net/sponsors/crosstown-littleton/?bfplayvid=4545849",
+   "requiresLogin": false,
+   "source": "LittletonChevy"
+  },
+  {
+   "id": "4537241",
+   "title": "Windsor vs. Springfield",
+   "date": "2026-10-09T23:00:00Z",
+   "season": 2026,
+   "sport": "Football",
+   "status": "Archived",
+   "home": "Springfield",
+   "away": "Windsor",
+   "teams": [
+    "Windsor",
+    "Springfield"
+   ],
+   "teamSlugs": [
+    "windsor",
+    "springfield"
+   ],
+   "round": "",
+   "durationSec": 6690,
+   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/4537241?autoplay=0",
+   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/32/28/89/0/3228890.png",
+   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4537241",
+   "pageUrl": "https://www.nsnsports.net/sponsors/vfn/?bfplayvid=4537241",
+   "requiresLogin": false,
+   "source": "VFN"
+  },
+  {
+   "id": "4537239",
+   "title": "Otter Valley vs. Woodstock",
+   "date": "2026-10-09T23:00:00Z",
+   "season": 2026,
+   "sport": "Football",
+   "status": "Archived",
+   "home": "Woodstock",
+   "away": "Otter Valley",
+   "teams": [
+    "Otter Valley",
+    "Woodstock"
+   ],
+   "teamSlugs": [
+    "otter-valley",
+    "woodstock"
+   ],
+   "round": "",
+   "durationSec": 7200,
+   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/4537239?autoplay=0",
+   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/32/28/89/0/3228890.png",
+   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4537239",
+   "pageUrl": "https://www.nsnsports.net/sponsors/vfn/?bfplayvid=4537239",
    "requiresLogin": false,
    "source": "VFN"
   },
@@ -1356,6 +1402,32 @@
    "source": "LittletonChevy"
   },
   {
+   "id": "4537238",
+   "title": "Brattleboro vs. Rutland",
+   "date": "2026-10-08T23:00:00Z",
+   "season": 2026,
+   "sport": "Football",
+   "status": "Archived",
+   "home": "Rutland",
+   "away": "Brattleboro",
+   "teams": [
+    "Brattleboro",
+    "Rutland"
+   ],
+   "teamSlugs": [
+    "brattleboro",
+    "rutland"
+   ],
+   "round": "",
+   "durationSec": 9870,
+   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/4537238?autoplay=0",
+   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/32/28/89/0/3228890.png",
+   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4537238",
+   "pageUrl": "https://www.nsnsports.net/sponsors/vfn/?bfplayvid=4537238",
+   "requiresLogin": false,
+   "source": "VFN"
+  },
+  {
    "id": "4545847",
    "title": "Seawolves vs. St. Johnsbury",
    "date": "2026-10-08T23:00:00Z",
@@ -1382,28 +1454,28 @@
    "source": "LittletonChevy"
   },
   {
-   "id": "4537238",
-   "title": "Brattleboro vs. Rutland",
-   "date": "2026-10-08T23:00:00Z",
+   "id": "4537236",
+   "title": "Milton vs. Spaulding",
+   "date": "2026-10-03T23:00:00Z",
    "season": 2026,
    "sport": "Football",
    "status": "Archived",
-   "home": "Rutland",
-   "away": "Brattleboro",
+   "home": "Spaulding",
+   "away": "Milton",
    "teams": [
-    "Brattleboro",
-    "Rutland"
+    "Milton",
+    "Spaulding"
    ],
    "teamSlugs": [
-    "brattleboro",
-    "rutland"
+    "milton",
+    "spaulding"
    ],
    "round": "",
-   "durationSec": 9870,
-   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/4537238?autoplay=0",
+   "durationSec": 9140,
+   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/4537236?autoplay=0",
    "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/32/28/89/0/3228890.png",
-   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4537238",
-   "pageUrl": "https://www.nsnsports.net/sponsors/vfn/?bfplayvid=4537238",
+   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4537236",
+   "pageUrl": "https://www.nsnsports.net/sponsors/vfn/?bfplayvid=4537236",
    "requiresLogin": false,
    "source": "VFN"
   },
@@ -1434,32 +1506,6 @@
    "source": "VFN"
   },
   {
-   "id": "4537236",
-   "title": "Milton vs. Spaulding",
-   "date": "2026-10-03T23:00:00Z",
-   "season": 2026,
-   "sport": "Football",
-   "status": "Archived",
-   "home": "Spaulding",
-   "away": "Milton",
-   "teams": [
-    "Milton",
-    "Spaulding"
-   ],
-   "teamSlugs": [
-    "milton",
-    "spaulding"
-   ],
-   "round": "",
-   "durationSec": 9140,
-   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/4537236?autoplay=0",
-   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/32/28/89/0/3228890.png",
-   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4537236",
-   "pageUrl": "https://www.nsnsports.net/sponsors/vfn/?bfplayvid=4537236",
-   "requiresLogin": false,
-   "source": "VFN"
-  },
-  {
    "id": "4546235",
    "title": "Mt. Abraham vs. Rice",
    "date": "2026-10-03T17:00:00Z",
@@ -1484,6 +1530,32 @@
    "pageUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4546235",
    "requiresLogin": false,
    "source": "NSN High Vermont"
+  },
+  {
+   "id": "4545846",
+   "title": "North Country vs. Lyndon Institute",
+   "date": "2026-10-03T17:00:00Z",
+   "season": 2026,
+   "sport": "Football",
+   "status": "Archived",
+   "home": "Lyndon Institute",
+   "away": "North Country",
+   "teams": [
+    "North Country",
+    "Lyndon Institute"
+   ],
+   "teamSlugs": [
+    "north-country",
+    "lyndon-institute"
+   ],
+   "round": "",
+   "durationSec": 10210,
+   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/4545846?autoplay=0",
+   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/43/62/50/0/4362500.png",
+   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4545846",
+   "pageUrl": "https://www.nsnsports.net/sponsors/crosstown-littleton/?bfplayvid=4545846",
+   "requiresLogin": false,
+   "source": "LittletonChevy"
   },
   {
    "id": "4537234",
@@ -1538,82 +1610,30 @@
    "source": "VFN"
   },
   {
-   "id": "4545846",
-   "title": "North Country vs. Lyndon Institute",
-   "date": "2026-10-03T17:00:00Z",
-   "season": 2026,
-   "sport": "Football",
-   "status": "Archived",
-   "home": "Lyndon Institute",
-   "away": "North Country",
-   "teams": [
-    "North Country",
-    "Lyndon Institute"
-   ],
-   "teamSlugs": [
-    "north-country",
-    "lyndon-institute"
-   ],
-   "round": "",
-   "durationSec": 10210,
-   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/4545846?autoplay=0",
-   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/43/62/50/0/4362500.png",
-   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4545846",
-   "pageUrl": "https://www.nsnsports.net/sponsors/crosstown-littleton/?bfplayvid=4545846",
-   "requiresLogin": false,
-   "source": "LittletonChevy"
-  },
-  {
-   "id": "4537030",
-   "title": "Springfield vs. U-32",
+   "id": "4545916",
+   "title": "BFA St. Albans vs. Mt. Anthony",
    "date": "2026-10-02T23:00:00Z",
    "season": 2026,
    "sport": "Football",
    "status": "Archived",
-   "home": "U-32",
-   "away": "Springfield",
+   "home": "Mt. Anthony",
+   "away": "BFA-St. Albans",
    "teams": [
-    "Springfield",
-    "U-32"
+    "BFA-St. Albans",
+    "Mt. Anthony"
    ],
    "teamSlugs": [
-    "springfield",
-    "u-32"
+    "bfa-st-albans",
+    "mt-anthony"
    ],
    "round": "",
-   "durationSec": 7240,
-   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/4537030?autoplay=0",
-   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/32/28/89/0/3228890.png",
-   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4537030",
-   "pageUrl": "https://www.nsnsports.net/sponsors/vfn/?bfplayvid=4537030",
+   "durationSec": 8970,
+   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/4545916?autoplay=0",
+   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/43/81/40/7/4381407.png",
+   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4545916",
+   "pageUrl": "https://www.nsnsports.net/sponsors/nwmc/?bfplayvid=4545916",
    "requiresLogin": false,
-   "source": "VFN"
-  },
-  {
-   "id": "4546079",
-   "title": "Middlebury vs. Hartford",
-   "date": "2026-10-02T23:00:00Z",
-   "season": 2026,
-   "sport": "Football",
-   "status": "Archived",
-   "home": "Hartford",
-   "away": "Middlebury",
-   "teams": [
-    "Middlebury",
-    "Hartford"
-   ],
-   "teamSlugs": [
-    "middlebury",
-    "hartford"
-   ],
-   "round": "",
-   "durationSec": 9520,
-   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/4546079?autoplay=0",
-   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/32/28/89/0/3228890.png",
-   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4546079",
-   "pageUrl": "https://www.nsnsports.net/sponsors/hartford-auto/?bfplayvid=4546079",
-   "requiresLogin": false,
-   "source": "Hartford Auto"
+   "source": "Northwestern Medical Center"
   },
   {
    "id": "4545917",
@@ -1642,30 +1662,30 @@
    "source": "Northwestern Medical Center"
   },
   {
-   "id": "4545916",
-   "title": "BFA St. Albans vs. Mt. Anthony",
+   "id": "4546079",
+   "title": "Middlebury vs. Hartford",
    "date": "2026-10-02T23:00:00Z",
    "season": 2026,
    "sport": "Football",
    "status": "Archived",
-   "home": "Mt. Anthony",
-   "away": "BFA-St. Albans",
+   "home": "Hartford",
+   "away": "Middlebury",
    "teams": [
-    "BFA-St. Albans",
-    "Mt. Anthony"
+    "Middlebury",
+    "Hartford"
    ],
    "teamSlugs": [
-    "bfa-st-albans",
-    "mt-anthony"
+    "middlebury",
+    "hartford"
    ],
    "round": "",
-   "durationSec": 8970,
-   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/4545916?autoplay=0",
-   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/43/81/40/7/4381407.png",
-   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4545916",
-   "pageUrl": "https://www.nsnsports.net/sponsors/nwmc/?bfplayvid=4545916",
+   "durationSec": 9520,
+   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/4546079?autoplay=0",
+   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/32/28/89/0/3228890.png",
+   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4546079",
+   "pageUrl": "https://www.nsnsports.net/sponsors/hartford-auto/?bfplayvid=4546079",
    "requiresLogin": false,
-   "source": "Northwestern Medical Center"
+   "source": "Hartford Auto"
   },
   {
    "id": "4545845",
@@ -1692,6 +1712,32 @@
    "pageUrl": "https://www.nsnsports.net/sponsors/crosstown-littleton/?bfplayvid=4545845",
    "requiresLogin": false,
    "source": "LittletonChevy"
+  },
+  {
+   "id": "4537030",
+   "title": "Springfield vs. U-32",
+   "date": "2026-10-02T23:00:00Z",
+   "season": 2026,
+   "sport": "Football",
+   "status": "Archived",
+   "home": "U-32",
+   "away": "Springfield",
+   "teams": [
+    "Springfield",
+    "U-32"
+   ],
+   "teamSlugs": [
+    "springfield",
+    "u-32"
+   ],
+   "round": "",
+   "durationSec": 7240,
+   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/4537030?autoplay=0",
+   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/32/28/89/0/3228890.png",
+   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4537030",
+   "pageUrl": "https://www.nsnsports.net/sponsors/vfn/?bfplayvid=4537030",
+   "requiresLogin": false,
+   "source": "VFN"
   },
   {
    "id": "4537029",
@@ -1798,6 +1844,32 @@
    "source": "VFN"
   },
   {
+   "id": "4451222",
+   "title": "Spaulding vs. Rice",
+   "date": "2026-09-26T16:50:00Z",
+   "season": 2026,
+   "sport": "Football",
+   "status": "Archived",
+   "home": "Rice Memorial",
+   "away": "Spaulding",
+   "teams": [
+    "Spaulding",
+    "Rice Memorial"
+   ],
+   "teamSlugs": [
+    "spaulding",
+    "rice-memorial"
+   ],
+   "round": "",
+   "durationSec": 9310,
+   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/4451222?autoplay=0",
+   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/56/01/42/3/5601423.png",
+   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4451222",
+   "pageUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4451222",
+   "requiresLogin": false,
+   "source": "NSN High Vermont"
+  },
+  {
    "id": "4451223",
    "title": "Missisquoi vs. Fairfax/Lamoille",
    "date": "2026-09-26T16:50:00Z",
@@ -1846,32 +1918,6 @@
    "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/23/62/06/236206.png",
    "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4451224",
    "pageUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4451224",
-   "requiresLogin": false,
-   "source": "NSN High Vermont"
-  },
-  {
-   "id": "4451222",
-   "title": "Spaulding vs. Rice",
-   "date": "2026-09-26T16:50:00Z",
-   "season": 2026,
-   "sport": "Football",
-   "status": "Archived",
-   "home": "Rice Memorial",
-   "away": "Spaulding",
-   "teams": [
-    "Spaulding",
-    "Rice Memorial"
-   ],
-   "teamSlugs": [
-    "spaulding",
-    "rice-memorial"
-   ],
-   "round": "",
-   "durationSec": 9310,
-   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/4451222?autoplay=0",
-   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/56/01/42/3/5601423.png",
-   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4451222",
-   "pageUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4451222",
    "requiresLogin": false,
    "source": "NSN High Vermont"
   },
@@ -1954,33 +2000,6 @@
    "source": "LittletonChevy"
   },
   {
-   "id": "4520457",
-   "title": "Rutland vs. Essex 2",
-   "date": "2026-09-26T00:50:00Z",
-   "season": 2026,
-   "sport": "Football",
-   "status": "Archived",
-   "home": "Essex",
-   "away": "Rutland",
-   "teams": [
-    "Rutland",
-    "Essex"
-   ],
-   "teamSlugs": [
-    "rutland",
-    "essex"
-   ],
-   "round": "",
-   "durationSec": 1020,
-   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/4520457?autoplay=0",
-   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/23/62/06/236206.png",
-   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4520457",
-   "pageUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4520457",
-   "requiresLogin": false,
-   "source": "NSN High Vermont",
-   "part": 2
-  },
-  {
    "id": "4520389",
    "title": "Burr & Burton vs. Seawolves 2",
    "date": "2026-09-26T00:50:00Z",
@@ -2008,30 +2027,109 @@
    "part": 2
   },
   {
-   "id": "4451040",
-   "title": "Colchester vs. BFA St. Albans",
+   "id": "4520457",
+   "title": "Rutland vs. Essex 2",
+   "date": "2026-09-26T00:50:00Z",
+   "season": 2026,
+   "sport": "Football",
+   "status": "Archived",
+   "home": "Essex",
+   "away": "Rutland",
+   "teams": [
+    "Rutland",
+    "Essex"
+   ],
+   "teamSlugs": [
+    "rutland",
+    "essex"
+   ],
+   "round": "",
+   "durationSec": 1020,
+   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/4520457?autoplay=0",
+   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/23/62/06/236206.png",
+   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4520457",
+   "pageUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4520457",
+   "requiresLogin": false,
+   "source": "NSN High Vermont",
+   "part": 2
+  },
+  {
+   "id": "4451035",
+   "title": "Mt. Anthony vs. Middlebury",
    "date": "2026-09-25T22:50:00Z",
    "season": 2026,
    "sport": "Football",
    "status": "Archived",
-   "home": "BFA-St. Albans",
-   "away": "Colchester",
+   "home": "Middlebury",
+   "away": "Mt. Anthony",
    "teams": [
-    "Colchester",
-    "BFA-St. Albans"
+    "Mt. Anthony",
+    "Middlebury"
    ],
    "teamSlugs": [
-    "colchester",
-    "bfa-st-albans"
+    "mt-anthony",
+    "middlebury"
    ],
    "round": "",
-   "durationSec": 9700,
-   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/4451040?autoplay=0",
-   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/43/81/40/7/4381407.png",
-   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4451040",
-   "pageUrl": "https://www.nsnsports.net/sponsors/nwmc/?bfplayvid=4451040",
+   "durationSec": 10010,
+   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/4451035?autoplay=0",
+   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/32/28/89/0/3228890.png",
+   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4451035",
+   "pageUrl": "https://www.nsnsports.net/sponsors/dennis-newton/?bfplayvid=4451035",
    "requiresLogin": false,
-   "source": "Northwestern Medical Center"
+   "source": "Dennis Newton Electrical"
+  },
+  {
+   "id": "4451034",
+   "title": "Rutland vs. Essex",
+   "date": "2026-09-25T22:50:00Z",
+   "season": 2026,
+   "sport": "Football",
+   "status": "Archived",
+   "home": "Essex",
+   "away": "Rutland",
+   "teams": [
+    "Rutland",
+    "Essex"
+   ],
+   "teamSlugs": [
+    "rutland",
+    "essex"
+   ],
+   "round": "",
+   "durationSec": 11350,
+   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/4451034?autoplay=0",
+   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/23/62/06/236206.png",
+   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4451034",
+   "pageUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4451034",
+   "requiresLogin": false,
+   "source": "NSN High Vermont"
+  },
+  {
+   "id": "4451033",
+   "title": "Burr & Burton vs. Seawolves",
+   "date": "2026-09-25T22:50:00Z",
+   "season": 2026,
+   "sport": "Football",
+   "status": "Archived",
+   "home": "Seawolves",
+   "away": "Burr & Burton",
+   "teams": [
+    "Burr & Burton",
+    "Seawolves"
+   ],
+   "teamSlugs": [
+    "burr-burton",
+    "seawolves"
+   ],
+   "round": "",
+   "durationSec": 8160,
+   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/4451033?autoplay=0",
+   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/23/62/06/236206.png",
+   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4451033",
+   "pageUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4451033",
+   "requiresLogin": false,
+   "source": "NSN High Vermont"
   },
   {
    "id": "4451039",
@@ -2086,56 +2184,30 @@
    "source": "VT Plumbing Heating"
   },
   {
-   "id": "4451035",
-   "title": "Mt. Anthony vs. Middlebury",
+   "id": "4451037",
+   "title": "Bellows Falls vs. U-32",
    "date": "2026-09-25T22:50:00Z",
    "season": 2026,
    "sport": "Football",
    "status": "Archived",
-   "home": "Middlebury",
-   "away": "Mt. Anthony",
+   "home": "U-32",
+   "away": "Bellows Falls",
    "teams": [
-    "Mt. Anthony",
-    "Middlebury"
+    "Bellows Falls",
+    "U-32"
    ],
    "teamSlugs": [
-    "mt-anthony",
-    "middlebury"
+    "bellows-falls",
+    "u-32"
    ],
    "round": "",
-   "durationSec": 10010,
-   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/4451035?autoplay=0",
+   "durationSec": 8000,
+   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/4451037?autoplay=0",
    "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/32/28/89/0/3228890.png",
-   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4451035",
-   "pageUrl": "https://www.nsnsports.net/sponsors/dennis-newton/?bfplayvid=4451035",
+   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4451037",
+   "pageUrl": "https://www.nsnsports.net/sponsors/lovell-farms/?bfplayvid=4451037",
    "requiresLogin": false,
-   "source": "Dennis Newton Electrical"
-  },
-  {
-   "id": "4451033",
-   "title": "Burr & Burton vs. Seawolves",
-   "date": "2026-09-25T22:50:00Z",
-   "season": 2026,
-   "sport": "Football",
-   "status": "Archived",
-   "home": "Seawolves",
-   "away": "Burr & Burton",
-   "teams": [
-    "Burr & Burton",
-    "Seawolves"
-   ],
-   "teamSlugs": [
-    "burr-burton",
-    "seawolves"
-   ],
-   "round": "",
-   "durationSec": 8160,
-   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/4451033?autoplay=0",
-   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/23/62/06/236206.png",
-   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4451033",
-   "pageUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4451033",
-   "requiresLogin": false,
-   "source": "NSN High Vermont"
+   "source": "Lovell Farms"
   },
   {
    "id": "4451036",
@@ -2736,6 +2808,58 @@
    "source": "NSN High Vermont"
   },
   {
+   "id": "4412788",
+   "title": "Hartford vs Rutland",
+   "date": "2026-09-11T22:50:00Z",
+   "season": 2026,
+   "sport": "Football",
+   "status": "Archived",
+   "home": "Rutland",
+   "away": "Hartford",
+   "teams": [
+    "Hartford",
+    "Rutland"
+   ],
+   "teamSlugs": [
+    "hartford",
+    "rutland"
+   ],
+   "round": "",
+   "durationSec": 9860,
+   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/4412788?autoplay=0",
+   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/32/28/89/0/3228890.png",
+   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4412788",
+   "pageUrl": "https://www.nsnsports.net/sponsors/hartford-auto/?bfplayvid=4412788",
+   "requiresLogin": false,
+   "source": "Hartford Auto"
+  },
+  {
+   "id": "4412703",
+   "title": "North Country vs. Woodstock",
+   "date": "2026-09-11T22:50:00Z",
+   "season": 2026,
+   "sport": "Football",
+   "status": "Archived",
+   "home": "Woodstock",
+   "away": "North Country",
+   "teams": [
+    "North Country",
+    "Woodstock"
+   ],
+   "teamSlugs": [
+    "north-country",
+    "woodstock"
+   ],
+   "round": "",
+   "durationSec": 7370,
+   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/4412703?autoplay=0",
+   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/43/62/50/0/4362500.png",
+   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4412703",
+   "pageUrl": "https://www.nsnsports.net/sponsors/crosstown-littleton/?bfplayvid=4412703",
+   "requiresLogin": false,
+   "source": "LittletonChevy"
+  },
+  {
    "id": "4412619",
    "title": "Mill River vs. Spaulding",
    "date": "2026-09-11T22:50:00Z",
@@ -2786,58 +2910,6 @@
    "pageUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4412620",
    "requiresLogin": false,
    "source": "NSN High Vermont"
-  },
-  {
-   "id": "4412703",
-   "title": "North Country vs. Woodstock",
-   "date": "2026-09-11T22:50:00Z",
-   "season": 2026,
-   "sport": "Football",
-   "status": "Archived",
-   "home": "Woodstock",
-   "away": "North Country",
-   "teams": [
-    "North Country",
-    "Woodstock"
-   ],
-   "teamSlugs": [
-    "north-country",
-    "woodstock"
-   ],
-   "round": "",
-   "durationSec": 7370,
-   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/4412703?autoplay=0",
-   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/43/62/50/0/4362500.png",
-   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4412703",
-   "pageUrl": "https://www.nsnsports.net/sponsors/crosstown-littleton/?bfplayvid=4412703",
-   "requiresLogin": false,
-   "source": "LittletonChevy"
-  },
-  {
-   "id": "4412788",
-   "title": "Hartford vs Rutland",
-   "date": "2026-09-11T22:50:00Z",
-   "season": 2026,
-   "sport": "Football",
-   "status": "Archived",
-   "home": "Rutland",
-   "away": "Hartford",
-   "teams": [
-    "Hartford",
-    "Rutland"
-   ],
-   "teamSlugs": [
-    "hartford",
-    "rutland"
-   ],
-   "round": "",
-   "durationSec": 9860,
-   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/4412788?autoplay=0",
-   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/32/28/89/0/3228890.png",
-   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4412788",
-   "pageUrl": "https://www.nsnsports.net/sponsors/hartford-auto/?bfplayvid=4412788",
-   "requiresLogin": false,
-   "source": "Hartford Auto"
   },
   {
    "id": "4412701",
@@ -2970,6 +3042,32 @@
    "source": "NSN High Vermont"
   },
   {
+   "id": "4336787",
+   "title": "Missisquoi vs. Windsor",
+   "date": "2026-09-05T17:00:00Z",
+   "season": 2026,
+   "sport": "Football",
+   "status": "Archived",
+   "home": "Windsor",
+   "away": "Missisquoi",
+   "teams": [
+    "Missisquoi",
+    "Windsor"
+   ],
+   "teamSlugs": [
+    "missisquoi",
+    "windsor"
+   ],
+   "round": "",
+   "durationSec": 7320,
+   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/4336787?autoplay=0",
+   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/23/62/06/236206.png",
+   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4336787",
+   "pageUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4336787",
+   "requiresLogin": false,
+   "source": "NSN High Vermont"
+  },
+  {
    "id": "4336786",
    "title": "Otter Valley vs. Mill River",
    "date": "2026-09-05T17:00:00Z",
@@ -2996,30 +3094,30 @@
    "source": "NSN High Vermont"
   },
   {
-   "id": "4336787",
-   "title": "Missisquoi vs. Windsor",
+   "id": "4336759",
+   "title": "Fairfax/Lamoille vs. Rice",
    "date": "2026-09-05T17:00:00Z",
    "season": 2026,
    "sport": "Football",
    "status": "Archived",
-   "home": "Windsor",
-   "away": "Missisquoi",
+   "home": "Rice Memorial",
+   "away": "Fairfax/Lamoille",
    "teams": [
-    "Missisquoi",
-    "Windsor"
+    "Fairfax/Lamoille",
+    "Rice Memorial"
    ],
    "teamSlugs": [
-    "missisquoi",
-    "windsor"
+    "fairfax-lamoille",
+    "rice-memorial"
    ],
    "round": "",
-   "durationSec": 7320,
-   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/4336787?autoplay=0",
-   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/23/62/06/236206.png",
-   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4336787",
-   "pageUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4336787",
+   "durationSec": 11270,
+   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/4336759?autoplay=0",
+   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/43/81/40/7/4381407.png",
+   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=4336759",
+   "pageUrl": "https://www.nsnsports.net/sponsors/nwmc/?bfplayvid=4336759",
    "requiresLogin": false,
-   "source": "NSN High Vermont"
+   "source": "Northwestern Medical Center"
   },
   {
    "id": "4363926",
@@ -3510,32 +3608,6 @@
    "source": "LittletonChevy"
   },
   {
-   "id": "2992620",
-   "title": "#8 BFA-St. Albans vs #1 Middlebury - VPA DIV I Wild Card Round",
-   "date": "2025-10-30T22:45:00Z",
-   "season": 2025,
-   "sport": "Football",
-   "status": "Archived",
-   "home": "Middlebury",
-   "away": "BFA-St. Albans",
-   "teams": [
-    "BFA-St. Albans",
-    "Middlebury"
-   ],
-   "teamSlugs": [
-    "bfa-st-albans",
-    "middlebury"
-   ],
-   "round": "VPA DIV I Wild Card Round",
-   "durationSec": 6980,
-   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/2992620?autoplay=0",
-   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/43/81/40/7/4381407.png",
-   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=2992620",
-   "pageUrl": "https://www.nsnsports.net/sponsors/nwmc/?bfplayvid=2992620",
-   "requiresLogin": false,
-   "source": "Northwestern Medical Center"
-  },
-  {
    "id": "2993036",
    "title": "#7 Mill River vs #2 Bellows Falls - VPA DIV II Wild Card Round",
    "date": "2025-10-30T22:45:00Z",
@@ -3560,6 +3632,32 @@
    "pageUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=2993036",
    "requiresLogin": false,
    "source": "NSN High Vermont"
+  },
+  {
+   "id": "2992620",
+   "title": "#8 BFA-St. Albans vs #1 Middlebury - VPA DIV I Wild Card Round",
+   "date": "2025-10-30T22:45:00Z",
+   "season": 2025,
+   "sport": "Football",
+   "status": "Archived",
+   "home": "Middlebury",
+   "away": "BFA-St. Albans",
+   "teams": [
+    "BFA-St. Albans",
+    "Middlebury"
+   ],
+   "teamSlugs": [
+    "bfa-st-albans",
+    "middlebury"
+   ],
+   "round": "VPA DIV I Wild Card Round",
+   "durationSec": 6980,
+   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/2992620?autoplay=0",
+   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/43/81/40/7/4381407.png",
+   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=2992620",
+   "pageUrl": "https://www.nsnsports.net/sponsors/nwmc/?bfplayvid=2992620",
+   "requiresLogin": false,
+   "source": "Northwestern Medical Center"
   },
   {
    "id": "2993030",
@@ -3719,32 +3817,6 @@
    "source": "NSN High Vermont"
   },
   {
-   "id": "2679629",
-   "title": "North Country vs Brattleboro",
-   "date": "2025-10-24T22:45:00Z",
-   "season": 2025,
-   "sport": "Football",
-   "status": "Archived",
-   "home": "Brattleboro",
-   "away": "North Country",
-   "teams": [
-    "North Country",
-    "Brattleboro"
-   ],
-   "teamSlugs": [
-    "north-country",
-    "brattleboro"
-   ],
-   "round": "",
-   "durationSec": 9940,
-   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/2679629?autoplay=0",
-   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/43/62/50/0/4362500.png",
-   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=2679629",
-   "pageUrl": "https://www.nsnsports.net/sponsors/crosstown-littleton/?bfplayvid=2679629",
-   "requiresLogin": false,
-   "source": "LittletonChevy"
-  },
-  {
    "id": "2957565",
    "title": "Mt. Mansfield vs BFA St. Albans",
    "date": "2025-10-24T22:45:00Z",
@@ -3769,6 +3841,32 @@
    "pageUrl": "https://www.nsnsports.net/sponsors/nwmc/?bfplayvid=2957565",
    "requiresLogin": false,
    "source": "Northwestern Medical Center"
+  },
+  {
+   "id": "2679629",
+   "title": "North Country vs Brattleboro",
+   "date": "2025-10-24T22:45:00Z",
+   "season": 2025,
+   "sport": "Football",
+   "status": "Archived",
+   "home": "Brattleboro",
+   "away": "North Country",
+   "teams": [
+    "North Country",
+    "Brattleboro"
+   ],
+   "teamSlugs": [
+    "north-country",
+    "brattleboro"
+   ],
+   "round": "",
+   "durationSec": 9940,
+   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/2679629?autoplay=0",
+   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/43/62/50/0/4362500.png",
+   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=2679629",
+   "pageUrl": "https://www.nsnsports.net/sponsors/crosstown-littleton/?bfplayvid=2679629",
+   "requiresLogin": false,
+   "source": "LittletonChevy"
   },
   {
    "id": "2957474",
@@ -3823,32 +3921,6 @@
    "source": "VFN"
   },
   {
-   "id": "2929717",
-   "title": "Fairfax vs Missisquoi",
-   "date": "2025-10-18T16:45:00Z",
-   "season": 2025,
-   "sport": "Football",
-   "status": "Archived",
-   "home": "Missisquoi",
-   "away": "BFA-Fairfax",
-   "teams": [
-    "BFA-Fairfax",
-    "Missisquoi"
-   ],
-   "teamSlugs": [
-    "bfa-fairfax",
-    "missisquoi"
-   ],
-   "round": "",
-   "durationSec": 8130,
-   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/2929717?autoplay=0",
-   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/43/81/40/7/4381407.png",
-   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=2929717",
-   "pageUrl": "https://www.nsnsports.net/sponsors/nwmc/?bfplayvid=2929717",
-   "requiresLogin": false,
-   "source": "Northwestern Medical Center"
-  },
-  {
    "id": "2929708",
    "title": "Milton vs Rice",
    "date": "2025-10-18T16:45:00Z",
@@ -3875,80 +3947,28 @@
    "source": "Northwestern Medical Center"
   },
   {
-   "id": "2923798",
-   "title": "Brattleboro vs Mt. Anthony",
-   "date": "2025-10-17T22:45:00Z",
+   "id": "2929717",
+   "title": "Fairfax vs Missisquoi",
+   "date": "2025-10-18T16:45:00Z",
    "season": 2025,
    "sport": "Football",
    "status": "Archived",
-   "home": "Mt. Anthony",
-   "away": "Brattleboro",
+   "home": "Missisquoi",
+   "away": "BFA-Fairfax",
    "teams": [
-    "Brattleboro",
-    "Mt. Anthony"
+    "BFA-Fairfax",
+    "Missisquoi"
    ],
    "teamSlugs": [
-    "brattleboro",
-    "mt-anthony"
+    "bfa-fairfax",
+    "missisquoi"
    ],
    "round": "",
-   "durationSec": 1630,
-   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/2923798?autoplay=0",
-   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/32/28/89/0/3228890.png",
-   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=2923798",
-   "pageUrl": "https://www.nsnsports.net/sponsors/vfn/?bfplayvid=2923798",
-   "requiresLogin": false,
-   "source": "VFN"
-  },
-  {
-   "id": "2930476",
-   "title": "Fair Haven vs U-32",
-   "date": "2025-10-17T22:45:00Z",
-   "season": 2025,
-   "sport": "Football",
-   "status": "Archived",
-   "home": "U-32",
-   "away": "Fair Haven",
-   "teams": [
-    "Fair Haven",
-    "U-32"
-   ],
-   "teamSlugs": [
-    "fair-haven",
-    "u-32"
-   ],
-   "round": "",
-   "durationSec": 8780,
-   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/2930476?autoplay=0",
-   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/23/62/06/236206.png",
-   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=2930476",
-   "pageUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=2930476",
-   "requiresLogin": false,
-   "source": "NSN High Vermont"
-  },
-  {
-   "id": "2923820",
-   "title": "Essex vs BFA St. Albans",
-   "date": "2025-10-17T22:45:00Z",
-   "season": 2025,
-   "sport": "Football",
-   "status": "Archived",
-   "home": "BFA-St. Albans",
-   "away": "Essex",
-   "teams": [
-    "Essex",
-    "BFA-St. Albans"
-   ],
-   "teamSlugs": [
-    "essex",
-    "bfa-st-albans"
-   ],
-   "round": "",
-   "durationSec": 9550,
-   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/2923820?autoplay=0",
+   "durationSec": 8130,
+   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/2929717?autoplay=0",
    "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/43/81/40/7/4381407.png",
-   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=2923820",
-   "pageUrl": "https://www.nsnsports.net/sponsors/nwmc/?bfplayvid=2923820",
+   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=2929717",
+   "pageUrl": "https://www.nsnsports.net/sponsors/nwmc/?bfplayvid=2929717",
    "requiresLogin": false,
    "source": "Northwestern Medical Center"
   },
@@ -4005,6 +4025,58 @@
    "source": "NSN High Vermont"
   },
   {
+   "id": "2923820",
+   "title": "Essex vs BFA St. Albans",
+   "date": "2025-10-17T22:45:00Z",
+   "season": 2025,
+   "sport": "Football",
+   "status": "Archived",
+   "home": "BFA-St. Albans",
+   "away": "Essex",
+   "teams": [
+    "Essex",
+    "BFA-St. Albans"
+   ],
+   "teamSlugs": [
+    "essex",
+    "bfa-st-albans"
+   ],
+   "round": "",
+   "durationSec": 9550,
+   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/2923820?autoplay=0",
+   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/43/81/40/7/4381407.png",
+   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=2923820",
+   "pageUrl": "https://www.nsnsports.net/sponsors/nwmc/?bfplayvid=2923820",
+   "requiresLogin": false,
+   "source": "Northwestern Medical Center"
+  },
+  {
+   "id": "2923798",
+   "title": "Brattleboro vs Mt. Anthony",
+   "date": "2025-10-17T22:45:00Z",
+   "season": 2025,
+   "sport": "Football",
+   "status": "Archived",
+   "home": "Mt. Anthony",
+   "away": "Brattleboro",
+   "teams": [
+    "Brattleboro",
+    "Mt. Anthony"
+   ],
+   "teamSlugs": [
+    "brattleboro",
+    "mt-anthony"
+   ],
+   "round": "",
+   "durationSec": 1630,
+   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/2923798?autoplay=0",
+   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/32/28/89/0/3228890.png",
+   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=2923798",
+   "pageUrl": "https://www.nsnsports.net/sponsors/vfn/?bfplayvid=2923798",
+   "requiresLogin": false,
+   "source": "VFN"
+  },
+  {
    "id": "2930474",
    "title": "Brattleboro vs Mt. Anthony",
    "date": "2025-10-17T22:45:00Z",
@@ -4027,6 +4099,32 @@
    "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/23/62/06/236206.png",
    "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=2930474",
    "pageUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=2930474",
+   "requiresLogin": false,
+   "source": "NSN High Vermont"
+  },
+  {
+   "id": "2930476",
+   "title": "Fair Haven vs U-32",
+   "date": "2025-10-17T22:45:00Z",
+   "season": 2025,
+   "sport": "Football",
+   "status": "Archived",
+   "home": "U-32",
+   "away": "Fair Haven",
+   "teams": [
+    "Fair Haven",
+    "U-32"
+   ],
+   "teamSlugs": [
+    "fair-haven",
+    "u-32"
+   ],
+   "round": "",
+   "durationSec": 8780,
+   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/2930476?autoplay=0",
+   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/23/62/06/236206.png",
+   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=2930476",
+   "pageUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=2930476",
    "requiresLogin": false,
    "source": "NSN High Vermont"
   },
@@ -4448,28 +4546,28 @@
    "source": "LittletonChevy"
   },
   {
-   "id": "2858085",
-   "title": "Rutland vs Mt. Anthony",
+   "id": "2858102",
+   "title": "Hartford vs Middlebury",
    "date": "2025-10-03T22:45:00Z",
    "season": 2025,
    "sport": "Football",
    "status": "Archived",
-   "home": "Mt. Anthony",
-   "away": "Rutland",
+   "home": "Middlebury",
+   "away": "Hartford",
    "teams": [
-    "Rutland",
-    "Mt. Anthony"
+    "Hartford",
+    "Middlebury"
    ],
    "teamSlugs": [
-    "rutland",
-    "mt-anthony"
+    "hartford",
+    "middlebury"
    ],
    "round": "",
-   "durationSec": 10530,
-   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/2858085?autoplay=0",
+   "durationSec": 8560,
+   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/2858102?autoplay=0",
    "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/23/62/06/236206.png",
-   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=2858085",
-   "pageUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=2858085",
+   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=2858102",
+   "pageUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=2858102",
    "requiresLogin": false,
    "source": "NSN High Vermont"
   },
@@ -4500,28 +4598,28 @@
    "source": "NSN High Vermont"
   },
   {
-   "id": "2858102",
-   "title": "Hartford vs Middlebury",
+   "id": "2858085",
+   "title": "Rutland vs Mt. Anthony",
    "date": "2025-10-03T22:45:00Z",
    "season": 2025,
    "sport": "Football",
    "status": "Archived",
-   "home": "Middlebury",
-   "away": "Hartford",
+   "home": "Mt. Anthony",
+   "away": "Rutland",
    "teams": [
-    "Hartford",
-    "Middlebury"
+    "Rutland",
+    "Mt. Anthony"
    ],
    "teamSlugs": [
-    "hartford",
-    "middlebury"
+    "rutland",
+    "mt-anthony"
    ],
    "round": "",
-   "durationSec": 8560,
-   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/2858102?autoplay=0",
+   "durationSec": 10530,
+   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/2858085?autoplay=0",
    "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/23/62/06/236206.png",
-   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=2858102",
-   "pageUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=2858102",
+   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=2858085",
+   "pageUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=2858085",
    "requiresLogin": false,
    "source": "NSN High Vermont"
   },
@@ -4838,32 +4936,6 @@
    "source": "Northwestern Medical Center"
   },
   {
-   "id": "2773249",
-   "title": "Mt. Mansfield vs Fair Haven",
-   "date": "2025-09-19T22:40:00Z",
-   "season": 2025,
-   "sport": "Football",
-   "status": "Archived",
-   "home": "Fair Haven",
-   "away": "Mt. Mansfield",
-   "teams": [
-    "Mt. Mansfield",
-    "Fair Haven"
-   ],
-   "teamSlugs": [
-    "mt-mansfield",
-    "fair-haven"
-   ],
-   "round": "",
-   "durationSec": 9410,
-   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/2773249?autoplay=0",
-   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/23/62/06/236206.png",
-   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=2773249",
-   "pageUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=2773249",
-   "requiresLogin": false,
-   "source": "NSN High Vermont"
-  },
-  {
    "id": "2750215",
    "title": "Rutland vs Middlebury",
    "date": "2025-09-19T22:40:00Z",
@@ -4886,6 +4958,32 @@
    "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/23/62/06/236206.png",
    "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=2750215",
    "pageUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=2750215",
+   "requiresLogin": false,
+   "source": "NSN High Vermont"
+  },
+  {
+   "id": "2773249",
+   "title": "Mt. Mansfield vs Fair Haven",
+   "date": "2025-09-19T22:40:00Z",
+   "season": 2025,
+   "sport": "Football",
+   "status": "Archived",
+   "home": "Fair Haven",
+   "away": "Mt. Mansfield",
+   "teams": [
+    "Mt. Mansfield",
+    "Fair Haven"
+   ],
+   "teamSlugs": [
+    "mt-mansfield",
+    "fair-haven"
+   ],
+   "round": "",
+   "durationSec": 9410,
+   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/2773249?autoplay=0",
+   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/23/62/06/236206.png",
+   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=2773249",
+   "pageUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=2773249",
    "requiresLogin": false,
    "source": "NSN High Vermont"
   },
@@ -5020,32 +5118,6 @@
    "source": "NSN High Vermont"
   },
   {
-   "id": "2679553",
-   "title": "North Country vs Mt. Mansfield",
-   "date": "2025-09-13T16:30:00Z",
-   "season": 2025,
-   "sport": "Football",
-   "status": "Archived",
-   "home": "Mt. Mansfield",
-   "away": "North Country",
-   "teams": [
-    "North Country",
-    "Mt. Mansfield"
-   ],
-   "teamSlugs": [
-    "north-country",
-    "mt-mansfield"
-   ],
-   "round": "",
-   "durationSec": 8310,
-   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/2679553?autoplay=0",
-   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/43/62/50/0/4362500.png",
-   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=2679553",
-   "pageUrl": "https://www.nsnsports.net/sponsors/crosstown-littleton/?bfplayvid=2679553",
-   "requiresLogin": false,
-   "source": "LittletonChevy"
-  },
-  {
    "id": "2679280",
    "title": "Fair Haven vs Lyndon Institute",
    "date": "2025-09-13T16:30:00Z",
@@ -5068,6 +5140,32 @@
    "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/43/62/50/0/4362500.png",
    "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=2679280",
    "pageUrl": "https://www.nsnsports.net/sponsors/crosstown-littleton/?bfplayvid=2679280",
+   "requiresLogin": false,
+   "source": "LittletonChevy"
+  },
+  {
+   "id": "2679553",
+   "title": "North Country vs Mt. Mansfield",
+   "date": "2025-09-13T16:30:00Z",
+   "season": 2025,
+   "sport": "Football",
+   "status": "Archived",
+   "home": "Mt. Mansfield",
+   "away": "North Country",
+   "teams": [
+    "North Country",
+    "Mt. Mansfield"
+   ],
+   "teamSlugs": [
+    "north-country",
+    "mt-mansfield"
+   ],
+   "round": "",
+   "durationSec": 8310,
+   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/2679553?autoplay=0",
+   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/43/62/50/0/4362500.png",
+   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=2679553",
+   "pageUrl": "https://www.nsnsports.net/sponsors/crosstown-littleton/?bfplayvid=2679553",
    "requiresLogin": false,
    "source": "LittletonChevy"
   },
@@ -5152,32 +5250,6 @@
    "source": "LittletonChevy"
   },
   {
-   "id": "2747783",
-   "title": "Mt. Anthony vs Hartford",
-   "date": "2025-09-12T22:40:00Z",
-   "season": 2025,
-   "sport": "Football",
-   "status": "Archived",
-   "home": "Hartford",
-   "away": "Mt. Anthony",
-   "teams": [
-    "Mt. Anthony",
-    "Hartford"
-   ],
-   "teamSlugs": [
-    "mt-anthony",
-    "hartford"
-   ],
-   "round": "",
-   "durationSec": 10050,
-   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/2747783?autoplay=0",
-   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/23/62/06/236206.png",
-   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=2747783",
-   "pageUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=2747783",
-   "requiresLogin": false,
-   "source": "NSN High Vermont"
-  },
-  {
    "id": "2747781",
    "title": "Essex vs Seawolves",
    "date": "2025-09-12T22:40:00Z",
@@ -5200,6 +5272,32 @@
    "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/23/62/06/236206.png",
    "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=2747781",
    "pageUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=2747781",
+   "requiresLogin": false,
+   "source": "NSN High Vermont"
+  },
+  {
+   "id": "2747783",
+   "title": "Mt. Anthony vs Hartford",
+   "date": "2025-09-12T22:40:00Z",
+   "season": 2025,
+   "sport": "Football",
+   "status": "Archived",
+   "home": "Hartford",
+   "away": "Mt. Anthony",
+   "teams": [
+    "Mt. Anthony",
+    "Hartford"
+   ],
+   "teamSlugs": [
+    "mt-anthony",
+    "hartford"
+   ],
+   "round": "",
+   "durationSec": 10050,
+   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/2747783?autoplay=0",
+   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/23/62/06/236206.png",
+   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=2747783",
+   "pageUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=2747783",
    "requiresLogin": false,
    "source": "NSN High Vermont"
   },
@@ -5256,32 +5354,6 @@
    "source": "LittletonChevy"
   },
   {
-   "id": "2679128",
-   "title": "Brattleboro vs St. Johnsbury",
-   "date": "2025-09-05T23:00:00Z",
-   "season": 2025,
-   "sport": "Football",
-   "status": "Archived",
-   "home": "St. Johnsbury",
-   "away": "Brattleboro",
-   "teams": [
-    "Brattleboro",
-    "St. Johnsbury"
-   ],
-   "teamSlugs": [
-    "brattleboro",
-    "st-johnsbury"
-   ],
-   "round": "",
-   "durationSec": 10340,
-   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/2679128?autoplay=0",
-   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/43/62/50/0/4362500.png",
-   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=2679128",
-   "pageUrl": "https://www.nsnsports.net/sponsors/crosstown-littleton/?bfplayvid=2679128",
-   "requiresLogin": false,
-   "source": "LittletonChevy"
-  },
-  {
    "id": "2679381",
    "title": "North Country vs BFA-St. Albans",
    "date": "2025-09-05T23:00:00Z",
@@ -5308,30 +5380,30 @@
    "source": "LittletonChevy"
   },
   {
-   "id": "2707851",
-   "title": "Seawolves vs Burr & Burton",
-   "date": "2025-09-05T22:40:00Z",
+   "id": "2679128",
+   "title": "Brattleboro vs St. Johnsbury",
+   "date": "2025-09-05T23:00:00Z",
    "season": 2025,
    "sport": "Football",
    "status": "Archived",
-   "home": "Burr & Burton",
-   "away": "Seawolves",
+   "home": "St. Johnsbury",
+   "away": "Brattleboro",
    "teams": [
-    "Seawolves",
-    "Burr & Burton"
+    "Brattleboro",
+    "St. Johnsbury"
    ],
    "teamSlugs": [
-    "seawolves",
-    "burr-burton"
+    "brattleboro",
+    "st-johnsbury"
    ],
    "round": "",
-   "durationSec": 8570,
-   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/2707851?autoplay=0",
-   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/23/62/06/236206.png",
-   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=2707851",
-   "pageUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=2707851",
+   "durationSec": 10340,
+   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/2679128?autoplay=0",
+   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/43/62/50/0/4362500.png",
+   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=2679128",
+   "pageUrl": "https://www.nsnsports.net/sponsors/crosstown-littleton/?bfplayvid=2679128",
    "requiresLogin": false,
-   "source": "NSN High Vermont"
+   "source": "LittletonChevy"
   },
   {
    "id": "2707880",
@@ -5356,6 +5428,32 @@
    "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/23/62/06/236206.png",
    "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=2707880",
    "pageUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=2707880",
+   "requiresLogin": false,
+   "source": "NSN High Vermont"
+  },
+  {
+   "id": "2707851",
+   "title": "Seawolves vs Burr & Burton",
+   "date": "2025-09-05T22:40:00Z",
+   "season": 2025,
+   "sport": "Football",
+   "status": "Archived",
+   "home": "Burr & Burton",
+   "away": "Seawolves",
+   "teams": [
+    "Seawolves",
+    "Burr & Burton"
+   ],
+   "teamSlugs": [
+    "seawolves",
+    "burr-burton"
+   ],
+   "round": "",
+   "durationSec": 8570,
+   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/2707851?autoplay=0",
+   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/23/62/06/236206.png",
+   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=2707851",
+   "pageUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=2707851",
    "requiresLogin": false,
    "source": "NSN High Vermont"
   },
@@ -5640,32 +5738,6 @@
    "source": "NSN High Vermont"
   },
   {
-   "id": "1175485",
-   "title": "Colchester vs St. Johnsbury",
-   "date": "2024-10-11T22:40:00Z",
-   "season": 2024,
-   "sport": "Football",
-   "status": "Archived",
-   "home": "St. Johnsbury",
-   "away": "Colchester",
-   "teams": [
-    "Colchester",
-    "St. Johnsbury"
-   ],
-   "teamSlugs": [
-    "colchester",
-    "st-johnsbury"
-   ],
-   "round": "",
-   "durationSec": 10380,
-   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/1175485?autoplay=0",
-   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/43/62/50/0/4362500.png",
-   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=1175485",
-   "pageUrl": "https://www.nsnsports.net/sponsors/crosstown-littleton/?bfplayvid=1175485",
-   "requiresLogin": true,
-   "source": "LittletonChevy"
-  },
-  {
    "id": "1175486",
    "title": "Lyndon vs Woodstock",
    "date": "2024-10-11T22:40:00Z",
@@ -5688,6 +5760,32 @@
    "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/43/62/50/0/4362500.png",
    "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=1175486",
    "pageUrl": "https://www.nsnsports.net/sponsors/crosstown-littleton/?bfplayvid=1175486",
+   "requiresLogin": true,
+   "source": "LittletonChevy"
+  },
+  {
+   "id": "1175485",
+   "title": "Colchester vs St. Johnsbury",
+   "date": "2024-10-11T22:40:00Z",
+   "season": 2024,
+   "sport": "Football",
+   "status": "Archived",
+   "home": "St. Johnsbury",
+   "away": "Colchester",
+   "teams": [
+    "Colchester",
+    "St. Johnsbury"
+   ],
+   "teamSlugs": [
+    "colchester",
+    "st-johnsbury"
+   ],
+   "round": "",
+   "durationSec": 10380,
+   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/1175485?autoplay=0",
+   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/43/62/50/0/4362500.png",
+   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=1175485",
+   "pageUrl": "https://www.nsnsports.net/sponsors/crosstown-littleton/?bfplayvid=1175485",
    "requiresLogin": true,
    "source": "LittletonChevy"
   },
@@ -5874,30 +5972,30 @@
    "source": "North Point"
   },
   {
-   "id": "1175420",
-   "title": "Windsor vs North Country",
+   "id": "1175461",
+   "title": "St. Johnsbury vs Brattleboro",
    "date": "2024-09-20T22:40:00Z",
    "season": 2024,
    "sport": "Football",
    "status": "Archived",
-   "home": "North Country",
-   "away": "Windsor",
+   "home": "Brattleboro",
+   "away": "St. Johnsbury",
    "teams": [
-    "Windsor",
-    "North Country"
+    "St. Johnsbury",
+    "Brattleboro"
    ],
    "teamSlugs": [
-    "windsor",
-    "north-country"
+    "st-johnsbury",
+    "brattleboro"
    ],
    "round": "",
-   "durationSec": 7510,
-   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/1175420?autoplay=0",
-   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/41/65/71/416571.png",
-   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=1175420",
-   "pageUrl": "https://www.nsnsports.net/sponsors/lccmnp/?bfplayvid=1175420",
+   "durationSec": 9950,
+   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/1175461?autoplay=0",
+   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/43/62/50/0/4362500.png",
+   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=1175461",
+   "pageUrl": "https://www.nsnsports.net/sponsors/crosstown-littleton/?bfplayvid=1175461",
    "requiresLogin": true,
-   "source": "North Point"
+   "source": "LittletonChevy"
   },
   {
    "id": "1175463",
@@ -5926,30 +6024,30 @@
    "source": "LittletonChevy"
   },
   {
-   "id": "1175461",
-   "title": "St. Johnsbury vs Brattleboro",
+   "id": "1175420",
+   "title": "Windsor vs North Country",
    "date": "2024-09-20T22:40:00Z",
    "season": 2024,
    "sport": "Football",
    "status": "Archived",
-   "home": "Brattleboro",
-   "away": "St. Johnsbury",
+   "home": "North Country",
+   "away": "Windsor",
    "teams": [
-    "St. Johnsbury",
-    "Brattleboro"
+    "Windsor",
+    "North Country"
    ],
    "teamSlugs": [
-    "st-johnsbury",
-    "brattleboro"
+    "windsor",
+    "north-country"
    ],
    "round": "",
-   "durationSec": 9950,
-   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/1175461?autoplay=0",
-   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/43/62/50/0/4362500.png",
-   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=1175461",
-   "pageUrl": "https://www.nsnsports.net/sponsors/crosstown-littleton/?bfplayvid=1175461",
+   "durationSec": 7510,
+   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/1175420?autoplay=0",
+   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/41/65/71/416571.png",
+   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=1175420",
+   "pageUrl": "https://www.nsnsports.net/sponsors/lccmnp/?bfplayvid=1175420",
    "requiresLogin": true,
-   "source": "LittletonChevy"
+   "source": "North Point"
   },
   {
    "id": "1175459",
@@ -5978,32 +6076,6 @@
    "source": "LittletonChevy"
   },
   {
-   "id": "1175419",
-   "title": "North Country vs Bellows Falls",
-   "date": "2024-09-13T22:40:00Z",
-   "season": 2024,
-   "sport": "Football",
-   "status": "Archived",
-   "home": "Bellows Falls",
-   "away": "North Country",
-   "teams": [
-    "North Country",
-    "Bellows Falls"
-   ],
-   "teamSlugs": [
-    "north-country",
-    "bellows-falls"
-   ],
-   "round": "",
-   "durationSec": 8900,
-   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/1175419?autoplay=0",
-   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/41/65/71/416571.png",
-   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=1175419",
-   "pageUrl": "https://www.nsnsports.net/sponsors/lccmnp/?bfplayvid=1175419",
-   "requiresLogin": true,
-   "source": "North Point"
-  },
-  {
    "id": "1175456",
    "title": "BFA-St. Albans vs St. Johnsbury",
    "date": "2024-09-13T22:40:00Z",
@@ -6028,6 +6100,32 @@
    "pageUrl": "https://www.nsnsports.net/sponsors/crosstown-littleton/?bfplayvid=1175456",
    "requiresLogin": true,
    "source": "LittletonChevy"
+  },
+  {
+   "id": "1175419",
+   "title": "North Country vs Bellows Falls",
+   "date": "2024-09-13T22:40:00Z",
+   "season": 2024,
+   "sport": "Football",
+   "status": "Archived",
+   "home": "Bellows Falls",
+   "away": "North Country",
+   "teams": [
+    "North Country",
+    "Bellows Falls"
+   ],
+   "teamSlugs": [
+    "north-country",
+    "bellows-falls"
+   ],
+   "round": "",
+   "durationSec": 8900,
+   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/1175419?autoplay=0",
+   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/41/65/71/416571.png",
+   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=1175419",
+   "pageUrl": "https://www.nsnsports.net/sponsors/lccmnp/?bfplayvid=1175419",
+   "requiresLogin": true,
+   "source": "North Point"
   },
   {
    "id": "1306106",
@@ -6422,32 +6520,6 @@
    "part": 2
   },
   {
-   "id": "688250",
-   "title": "North Country vs Mt. Mansfield",
-   "date": "2023-10-14T16:40:00Z",
-   "season": 2023,
-   "sport": "Football",
-   "status": "Archived",
-   "home": "Mt. Mansfield",
-   "away": "North Country",
-   "teams": [
-    "North Country",
-    "Mt. Mansfield"
-   ],
-   "teamSlugs": [
-    "north-country",
-    "mt-mansfield"
-   ],
-   "round": "",
-   "durationSec": 8050,
-   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/688250?autoplay=0",
-   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/41/65/71/416571.png",
-   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=688250",
-   "pageUrl": "https://www.nsnsports.net/sponsors/lccmnp/?bfplayvid=688250",
-   "requiresLogin": true,
-   "source": "North Point"
-  },
-  {
    "id": "688248",
    "title": "Bellows Falls vs Lyndon",
    "date": "2023-10-14T16:40:00Z",
@@ -6472,6 +6544,32 @@
    "pageUrl": "https://www.nsnsports.net/sponsors/crosstown-littleton/?bfplayvid=688248",
    "requiresLogin": true,
    "source": "LittletonChevy"
+  },
+  {
+   "id": "688250",
+   "title": "North Country vs Mt. Mansfield",
+   "date": "2023-10-14T16:40:00Z",
+   "season": 2023,
+   "sport": "Football",
+   "status": "Archived",
+   "home": "Mt. Mansfield",
+   "away": "North Country",
+   "teams": [
+    "North Country",
+    "Mt. Mansfield"
+   ],
+   "teamSlugs": [
+    "north-country",
+    "mt-mansfield"
+   ],
+   "round": "",
+   "durationSec": 8050,
+   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/688250?autoplay=0",
+   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/41/65/71/416571.png",
+   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=688250",
+   "pageUrl": "https://www.nsnsports.net/sponsors/lccmnp/?bfplayvid=688250",
+   "requiresLogin": true,
+   "source": "North Point"
   },
   {
    "id": "688247",
@@ -8054,6 +8152,32 @@
    "source": "LittletonChevy"
   },
   {
+   "id": "299130",
+   "title": "Brattleboro vs North Country",
+   "date": "2021-09-17T22:40:00Z",
+   "season": 2021,
+   "sport": "Football",
+   "status": "Archived",
+   "home": "North Country",
+   "away": "Brattleboro",
+   "teams": [
+    "Brattleboro",
+    "North Country"
+   ],
+   "teamSlugs": [
+    "brattleboro",
+    "north-country"
+   ],
+   "round": "",
+   "durationSec": 9412,
+   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/299130?autoplay=0",
+   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/41/65/71/416571.png",
+   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=299130",
+   "pageUrl": "https://www.nsnsports.net/sponsors/lccmnp/?bfplayvid=299130",
+   "requiresLogin": true,
+   "source": "North Point"
+  },
+  {
    "id": "299132",
    "title": "Colchester vs St. Johnsbury",
    "date": "2021-09-17T22:40:00Z",
@@ -8080,30 +8204,30 @@
    "source": "LittletonChevy"
   },
   {
-   "id": "299130",
-   "title": "Brattleboro vs North Country",
-   "date": "2021-09-17T22:40:00Z",
+   "id": "289721",
+   "title": "Lyndon vs Brattleboro",
+   "date": "2021-09-10T22:40:00Z",
    "season": 2021,
    "sport": "Football",
    "status": "Archived",
-   "home": "North Country",
-   "away": "Brattleboro",
+   "home": "Brattleboro",
+   "away": "Lyndon Institute",
    "teams": [
-    "Brattleboro",
-    "North Country"
+    "Lyndon Institute",
+    "Brattleboro"
    ],
    "teamSlugs": [
-    "brattleboro",
-    "north-country"
+    "lyndon-institute",
+    "brattleboro"
    ],
    "round": "",
-   "durationSec": 9412,
-   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/299130?autoplay=0",
-   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/41/65/71/416571.png",
-   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=299130",
-   "pageUrl": "https://www.nsnsports.net/sponsors/lccmnp/?bfplayvid=299130",
+   "durationSec": 8792,
+   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/289721?autoplay=0",
+   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/43/62/50/0/4362500.png",
+   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=289721",
+   "pageUrl": "https://www.nsnsports.net/sponsors/crosstown-littleton/?bfplayvid=289721",
    "requiresLogin": true,
-   "source": "North Point"
+   "source": "LittletonChevy"
   },
   {
    "id": "289730",
@@ -8154,32 +8278,6 @@
    "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/43/62/50/0/4362500.png",
    "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=289724",
    "pageUrl": "https://www.nsnsports.net/sponsors/crosstown-littleton/?bfplayvid=289724",
-   "requiresLogin": true,
-   "source": "LittletonChevy"
-  },
-  {
-   "id": "289721",
-   "title": "Lyndon vs Brattleboro",
-   "date": "2021-09-10T22:40:00Z",
-   "season": 2021,
-   "sport": "Football",
-   "status": "Archived",
-   "home": "Brattleboro",
-   "away": "Lyndon Institute",
-   "teams": [
-    "Lyndon Institute",
-    "Brattleboro"
-   ],
-   "teamSlugs": [
-    "lyndon-institute",
-    "brattleboro"
-   ],
-   "round": "",
-   "durationSec": 8792,
-   "embedUrl": "https://vcloud.hudl.com/broadcast/embed/289721?autoplay=0",
-   "thumbnail": "https://d3erbgikz6mtmj.cloudfront.net/image/43/62/50/0/4362500.png",
-   "nsnUrl": "https://www.nsnsports.net/high-schools/vermont/?bfplayvid=289721",
-   "pageUrl": "https://www.nsnsports.net/sponsors/crosstown-littleton/?bfplayvid=289721",
    "requiresLogin": true,
    "source": "LittletonChevy"
   },
